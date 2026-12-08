@@ -1,98 +1,73 @@
-<h1 align="center">
-  <img src="./assets/profile-banner.svg" width="900" alt="Lê Hồng Quang — Computer Science Graduate. Applied AI, Computer Vision, and LLMs.">
-</h1>
+# Hey, I'm Lê Hồng Quang
 
-<p align="center">
-  <a href="#featured-projects">Projects</a> ·
-  <a href="#technical-skills">Tech stack</a> ·
-  <a href="#experience">Experience</a> ·
-  <a href="#github-activity">GitHub activity</a>
+## 🧑‍💻 About Me
+
+I'm a Computer Science graduate from Ton Duc Thang University. I work on applied AI, with a focus on computer vision and language models. My projects include Vietnamese OCR, real-time video analytics, and retrieval-augmented generation (RAG) for Vietnamese traffic regulations.
+
+## 🚀 My Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&amp;logo=c&amp;logoColor=121212" alt="C">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript">
 </p>
 
-## About me
+### AI and Computer Vision
 
-I build AI systems that recognize Vietnamese text, analyze video, and answer questions from documents. My work spans data preparation, model training and evaluation, and deployment. I've worked with YOLO and TensorRT for video inference and built a retrieval-augmented generation (RAG) assistant for Vietnamese traffic regulations.
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/YOLOv7%20%2F%20YOLOv9-4F46E5?style=for-the-badge" alt="YOLOv7 and YOLOv9">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/TensorRT-365700?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="TensorRT">
+  <img src="https://img.shields.io/badge/DeepStream-365700?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="NVIDIA DeepStream">
+</p>
 
-## Featured projects
+### LLMs, Data and Tools
 
-[![Vietnamese Traffic Law RAG Assistant](./assets/project-rag.svg)](https://github.com/lehongquang1502/vietnamese-traffic-law-rag)
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/Gemini-3159CA?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/Streamlit-A82534?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/MongoDB-00684A?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Docker-116BB5?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
+</p>
 
-I built a Streamlit assistant that retrieves passages from **151 pages** of Vietnamese traffic penalty regulations. It cites the relevant article, clause, and PDF page in its answers. I evaluated it on a 10-query benchmark and analyzed where retrieval fell short.
+## 📌 Featured Projects
 
-`Python` `LangChain (LCEL)` `ChromaDB` `Gemini` `Streamlit` `PyPDF`
+- **[Vietnamese Traffic Law RAG Assistant](https://github.com/lehongquang1502/vietnamese-traffic-law-rag)** · Built a Streamlit assistant that searches 151 pages of Vietnamese traffic penalty regulations and cites the relevant article, clause, and PDF page. Evaluated it on a 10-query benchmark. `LangChain` `ChromaDB` `Gemini`
+- **[Vietnamese End-to-End OCR System](https://github.com/lehongquang1502/Optical-Character-Recognition)** · Combined CRAFT text detection with a CNN–Transformer recognizer. Implemented preprocessing and padding masks, and built a dictionary-based post-processor for Vietnamese tone marks. The recognizer achieved **95.06% character-level accuracy** on **100,000 validation samples**. `PyTorch` `CRAFT`
+- **[Minicloud System](https://github.com/lehongquang1502/Minicloud_System)** · Implemented infrastructure for a private cloud lab with BIND DNS, a Python API, an Nginx reverse proxy, and Prometheus/Grafana monitoring. The stack deploys with a single Docker Compose command. `Docker Compose` `Nginx` `Grafana`
 
-[![Vietnamese End-to-End OCR System](./assets/project-ocr.svg)](https://github.com/lehongquang1502/Optical-Character-Recognition)
+Other projects · [Visual Question Answering](https://github.com/lehongquang1502/Visual-Question-Answering-) · [ML Classification and Regression](https://github.com/lehongquang1502/Machine-Learning-Models-for-Classification-and-Regression) · [Cloud Lab 02](https://github.com/lehongquang1502/cloud_lab02)
 
-I worked on text detection and recognition in a three-person team. The pipeline combines CRAFT for text detection with a lightweight CNN–Transformer for recognition. I implemented preprocessing and attention masks for padded inputs and built a dictionary-based post-processor to restore Vietnamese tone marks. The recognizer reached **95.06% character-level accuracy** on a **100,000-sample validation set**.
+## 💼 Experience
 
-`Python` `PyTorch` `CRAFT (EasyOCR)` `CNN` `Transformer`
-
-[![Minicloud System](./assets/project-cloud.svg)](https://github.com/lehongquang1502/Minicloud_System)
-
-I implemented backend and infrastructure components for a private cloud lab in a three-person team. The stack includes a Python API, BIND for internal DNS, and an Nginx reverse proxy. It uses isolated Docker networks, exposes monitoring through Prometheus and Grafana, and deploys with a single Docker Compose command.
-
-`Python` `Docker Compose` `BIND` `Nginx` `Prometheus` `Node Exporter` `Grafana`
-
-<details>
-<summary>More projects</summary>
-
-- [Visual Question Answering](https://github.com/lehongquang1502/Visual-Question-Answering-) · Answers natural-language questions about images.
-- [Machine Learning Models for Classification and Regression](https://github.com/lehongquang1502/Machine-Learning-Models-for-Classification-and-Regression) · Compares models on UCI datasets, from preprocessing to evaluation and analysis of overfitting.
-- [Cloud Lab 02](https://github.com/lehongquang1502/cloud_lab02) · Cloud computing lab.
-
-</details>
-
-## Technical skills
-
-### Programming
-
-![Python](https://img.shields.io/badge/Python-254775?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-254775?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-254775?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-254775?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-254775?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-
-### Computer vision and model deployment
-
-![PyTorch](https://img.shields.io/badge/PyTorch-14524d?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-14524d?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLOv7/v9](https://img.shields.io/badge/YOLOv7%2Fv9-14524d?style=for-the-badge)
-![TensorRT](https://img.shields.io/badge/TensorRT-14524d?style=for-the-badge&logo=nvidia&logoColor=white)
-![DeepStream](https://img.shields.io/badge/DeepStream-14524d?style=for-the-badge&logo=nvidia&logoColor=white)
-
-Also used `PyTorch Lightning` and `Label Studio`.
-
-### LLMs, data and infrastructure
-
-![LangChain](https://img.shields.io/badge/LangChain-443570?style=for-the-badge&logo=langchain&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-443570?style=for-the-badge&logo=googlegemini&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-443570?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-443570?style=for-the-badge&logo=docker&logoColor=white)
-
-Also used `ChromaDB`, `Streamlit`, `MySQL`, `asyncio`, `Docker Compose`, `Nginx`, `Prometheus`, and `Grafana`.
-
-## Experience
-
-### AI Engineer Intern · TMA Solutions
-
-*March–June 2026*
+**AI Engineer Intern at TMA Solutions** · March–June 2026
 
 - Contributed to product counting and fire detection modules for a smart manufacturing video analytics project.
-- Compared YOLOv7 and YOLOv9 on mean average precision (mAP) and inference latency, and extended a YOLO training codebase to train across multiple datasets.
-- Built an asynchronous Python pipeline to import Label Studio annotations into MongoDB using a two-worker queue.
-- Converted model weights into TensorRT engines for inference and explored NVIDIA DeepStream and vision-language models for real-time video analytics.
+- Compared YOLOv7 and YOLOv9 on mean average precision (mAP) and inference latency. Extended a YOLO training codebase to support multiple datasets.
+- Built an asynchronous Python pipeline that imported Label Studio annotations into MongoDB through a two-worker queue.
+- Converted model weights into TensorRT engines and explored NVIDIA DeepStream and vision-language models for real-time video analytics.
 
-## Education and recognition
+## 🎓 Education and Recognition
 
 - **B.Sc. in Computer Science**, Ton Duc Thang University (2022–2026) · GPA **8.09/10**
 - **TDTU Academic Incentive Scholarship**, Very Good category, semester 1 of 2024–2025
 - **Python for Data Science, AI & Development**, IBM (2025)
 - **Agile & Scrum Framework**, TechBase (2024)
 
-## GitHub activity
+## 📈 My Contributions
 
 <p align="center">
   <a href="https://github.com/lehongquang1502?tab=overview#contribution-activity">
-    <img src="https://streak-stats.demolab.com/?user=lehongquang1502&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=12" width="490" alt="GitHub contribution streak for lehongquang1502">
+    <img src="https://streak-stats.demolab.com/?user=lehongquang1502&amp;theme=vue-dark&amp;hide_border=true&amp;date_format=M%20j%5B%2C%20Y%5D" width="425" alt="GitHub contribution streak">
+  </a>
+  <a href="https://github.com/lehongquang1502?tab=repositories">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lehongquang1502&amp;theme=vue" width="285" alt="Top languages by GitHub repository count">
   </a>
 </p>
